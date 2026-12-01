@@ -12,1769 +12,6 @@ soong_namespace {
 }
 
 cc_prebuilt_library_shared {
-    name: "com.qti.eeprom.gt24p128c2csli_imx766",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.eeprom.gt24p128c2csli_imx766.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.eeprom.irs2381c_polar",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.eeprom.irs2381c_polar.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.eeprom.p24c256c_imx766",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.eeprom.p24c256c_imx766.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.eeprom.truly_cmb433",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.eeprom.truly_cmb433.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.ois.bu63169gwz",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.ois.bu63169gwz.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.ois.dw9784",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.ois.dw9784.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx362",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx362.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx363",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx363.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx376",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx376.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx386",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx386.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx476",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx476.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx481",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx481.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx519",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx519.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx563",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx563.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx576",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx576.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx586",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx586.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx588",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx588.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx686",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx686.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx688",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx688.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx766",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx766.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx858",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx858.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.imx888",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.imx888.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.max7366_6dof",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.max7366_6dof.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.max7366_eyetrack",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.max7366_eyetrack.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.max7366_ov6211",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.max7366_ov6211.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.max7366_ov9282",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.max7366_ov9282.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.ov13855",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.ov13855.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.ov32c4c",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.ov32c4c.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.ov64b40",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.ov64b40.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.ov7251",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.ov7251.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.s5k2l7",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.s5k2l7.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.s5k2x5sp",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.s5k2x5sp.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.s5k33dxx",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.s5k33dxx.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.s5k3m5",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.s5k3m5.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.s5k3p9",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.s5k3p9.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.s5k4h7",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.s5k4h7.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.s5k5e9yu05",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.s5k5e9yu05.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.s5k5e9yx04",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.s5k5e9yx04.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.s5khp1s",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.s5khp1s.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.s5kjd1sp",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.s5kjd1sp.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "com.qti.sensor.s5kjn5",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/camera/com.qti.sensor.s5kjn5.so",
-            ],
-            shared_libs: [
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libcamxcoreutils",
-                "libcamxmetadata",
-                "libcamxsocketserverutil",
-                "libhardware",
-                "libhidlbase",
-                "libhidltransport",
-                "libcamxcommonutils",
-                "libcamxods",
-                "libcamxasyncdumpmanager",
-                "libcamxsettingsmanager",
-                "libqti_vndfwk_detect",
-                "vendor.oplus.hardware.osense.client-V1-ndk",
-                "libosenseaidlhalclient",
-                "libbinder_ndk",
-                "libosensenativeproxy_client",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "camera",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "com.qti.eisv2",
     owner: "oneplus",
     strip: {
@@ -3808,6 +2045,7 @@ cc_prebuilt_library_shared {
                 "libcom.qti.chinodeutils",
                 "libsync",
                 "libcamxswispiqmodule",
+                "libVideoFaceLUT",
                 "libz",
                 "libc",
                 "libm",
@@ -7732,9 +5970,11 @@ cc_prebuilt_library_shared {
                 "libsensinghubapi",
                 "libsensinghubsession",
                 "vendor.oplus.hardware.camera_rfi-V1-service-impl",
+                "libolc_vnd",
                 "libsv",
                 "libsynx",
                 "libopluscameraframeboost",
+                "libocam_hmbird",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
                 "libsensorbridge",
@@ -8815,6 +7055,7 @@ cc_prebuilt_library_shared {
                 "libcutils",
                 "liblog",
                 "libutils",
+                "libhwconfigurationutil",
                 "libc",
                 "libm",
                 "libdl",
@@ -9027,35 +7268,6 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libcamxcommonutils",
                 "libhwconfigurationutil",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libcamxsocketclientutil",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libcamxsocketclientutil.so",
-            ],
-            shared_libs: [
-                "libcamxasyncdumpmanager",
-                "libcamxcommonutils",
-                "libc++",
-                "libcutils",
-                "liblog",
-                "libutils",
                 "libc",
                 "libm",
                 "libdl",
@@ -9607,7 +7819,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libeepromcutter",
+    name: "libdscaalgo",
     owner: "oneplus",
     strip: {
         none: true,
@@ -9615,9 +7827,27 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/vendor/lib64/libeepromcutter.so",
+                "proprietary/vendor/lib64/libdscaalgo.so",
             ],
             shared_libs: [
+                "libc++",
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libcamxcoreutils",
+                "libcamxmetadata",
+                "libcamxsocketserverutil",
+                "libhardware",
+                "libhidlbase",
+                "libhidltransport",
+                "libcamxcommonutils",
+                "libcamxods",
+                "libcamxasyncdumpmanager",
+                "libcamxsettingsmanager",
+                "libqti_vndfwk_detect",
+                "libcdsprpc",
+                "libopencv",
+                "libz",
                 "libc",
                 "libm",
                 "libdl",
@@ -10758,6 +8988,7 @@ cc_prebuilt_library_shared {
                 "libcamxfdengine",
                 "libcutils",
                 "libcamxsocketserverutil",
+                "libhwconfigurationutil",
                 "liblog",
                 "libc",
                 "libm",
@@ -11323,566 +9554,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libDLDPP_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libDLDPP_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libHexlpQnnHtp",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libHexlpQnnHtp.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libHexlpQnnSystem",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libHexlpQnnSystem.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libVppFrcQnnHtp",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libVppFrcQnnHtp.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libapn_dsp_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libapn_dsp_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libbitml_nsp_81na_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libbitml_nsp_81na_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libbitml_nsp_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libbitml_nsp_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libdspCV_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libdspCV_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libfastcvadsp",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libfastcvadsp.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libfastcvdsp_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libfastcvdsp_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libhdr_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libhdr_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libmobilenet_dsp_frc",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libmobilenet_dsp_frc.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libmobilenet_dsp_frc_networks",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libmobilenet_dsp_frc_networks.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libnsp_ipc_cdsp_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libnsp_ipc_cdsp_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libnspextensioncopyprovider",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libnspextensioncopyprovider.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libnspextensionfrcprovider",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libnspextensionfrcprovider.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libnspextensiongenericqnnprovider",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libnspextensiongenericqnnprovider.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libnspextensionsuperresolutionprovider",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libnspextensionsuperresolutionprovider.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libqsegnetengine_dsp_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libqsegnetengine_dsp_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libscveT2T_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libscveT2T_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libsvDescMatchImpl_dsp_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libsvDescMatchImpl_dsp_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libsvDescMatch_dsp",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libsvDescMatch_dsp.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libsvdsp",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libsvdsp.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libsvswdsp",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libsvswdsp.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libsvswdsp_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libsvswdsp_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libvpp_frc",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libvpp_frc.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libvpp_gfrc_networks",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libvpp_gfrc_networks.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libvpp_svc_skel",
-    owner: "oneplus",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/rfs/dsp/libvpp_svc_skel.so",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    check_elf_files: false,
-    relative_install_path: "rfs/dsp",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.camera.aon-service-impl",
     owner: "oneplus",
     strip: {
@@ -11973,7 +9644,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libdolbyeffect_4.1",
+    name: "libdolbyeffect_5.0",
     owner: "oneplus",
     strip: {
         none: true,
@@ -11981,13 +9652,48 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/system_ext/lib64/libdolbyeffect_4.1.so",
+                "proprietary/system_ext/lib64/libdolbyeffect_5.0.so",
             ],
             shared_libs: [
+                "libGLESv3",
+                "libEGL",
                 "liblog",
-                "libutils",
-                "libcutils",
+                "libm",
+                "libdl",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    check_elf_files: false,
+    prefer: true,
+    system_ext_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libdolbyui",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/libdolbyui.so",
+            ],
+            shared_libs: [
+                "android.hardware.graphics.mapper@4.0",
+                "libbase",
                 "libbinder_ndk",
+                "libcutils",
+                "libgralloctypes",
+                "libhidlbase",
+                "libsync",
+                "libutils",
+                "liblog",
+                "libvndksupport",
+                "android.hardware.graphics.common-V7-ndk",
+                "android.hardware.graphics.allocator-V2-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -12002,7 +9708,7 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "liboplusdolbyeffect_4.1",
+    name: "liboplusdolbyeffect_5.0",
     owner: "oneplus",
     strip: {
         none: true,
@@ -12010,10 +9716,10 @@ cc_prebuilt_library_shared {
     target: {
         android_arm64: {
             srcs: [
-                "proprietary/system_ext/lib64/liboplusdolbyeffect_4.1.so",
+                "proprietary/system_ext/lib64/liboplusdolbyeffect_5.0.so",
             ],
             shared_libs: [
-                "libdolbyeffect_4.1",
+                "libdolbyeffect_5.0",
                 "libc++",
                 "libc",
                 "libm",
@@ -12195,6 +9901,31 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libaiboost_litert",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/aiframe/libaiboost_litert.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libm",
+                "libdl",
+                "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "aiframe",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libaiboost_qnn_external_delegate.aiframe",
     stem: "libaiboost_qnn_external_delegate",
     owner: "oneplus",
@@ -12337,7 +10068,7 @@ cc_prebuilt_library_shared {
                 "android.frameworks.sensorservice@1.0",
                 "libsensorbridge",
                 "libbinder_ndk",
-                "vendor.oplus.hardware.charger-V9-ndk",
+                "vendor.oplus.hardware.charger-V11-ndk",
                 "liboutils",
                 "libocompression",
                 "vendor.oplus.hardware.commondcs-V1-ndk",
@@ -12388,7 +10119,7 @@ cc_prebuilt_library_shared {
                 "android.frameworks.sensorservice@1.0",
                 "libsensorbridge",
                 "libbinder_ndk",
-                "vendor.oplus.hardware.charger-V9-ndk",
+                "vendor.oplus.hardware.charger-V11-ndk",
                 "liboutils",
                 "libocompression",
                 "vendor.oplus.hardware.commondcs-V1-ndk",
@@ -12437,7 +10168,7 @@ cc_prebuilt_library_shared {
                 "android.frameworks.sensorservice@1.0",
                 "libsensorbridge",
                 "libbinder_ndk",
-                "vendor.oplus.hardware.charger-V9-ndk",
+                "vendor.oplus.hardware.charger-V11-ndk",
                 "liboutils",
                 "libocompression",
                 "vendor.oplus.hardware.commondcs-V1-ndk",
@@ -12662,7 +10393,7 @@ cc_prebuilt_library_shared {
                 "vendor.oplus.hardware.camera.aon-service-impl",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.charger-V9-ndk",
+                "vendor.oplus.hardware.charger-V11-ndk",
                 "libocompression",
                 "vendor.oplus.hardware.commondcs-V1-ndk",
                 "libbinder",
@@ -12863,6 +10594,42 @@ cc_prebuilt_library_shared {
                 "libhwconfigurationutil",
                 "libcamxcommonutils",
                 "libVideoAIProc",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "camera/components",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "com.oplus.node.videodehaze",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/camera/components/com.oplus.node.videodehaze.so",
+            ],
+            shared_libs: [
+                "libcamera_metadata",
+                "libchilog",
+                "libcom.qti.chinodeutils",
+                "libutils",
+                "libcutils",
+                "libOpenCL",
+                "libhwconfigurationutil",
+                "libVideoDehaze",
+                "libcamxcommonutils",
+                "liboutils",
                 "liblog",
                 "libc++",
                 "libc",
@@ -13168,7 +10935,7 @@ cc_prebuilt_library_shared {
                 "vendor.oplus.hardware.camera.aon-service-impl",
                 "android.frameworks.sensorservice@1.0",
                 "libsensorndkbridge",
-                "vendor.oplus.hardware.charger-V9-ndk",
+                "vendor.oplus.hardware.charger-V11-ndk",
                 "liboutils",
                 "libocompression",
                 "vendor.oplus.hardware.commondcs-V1-ndk",
@@ -13179,6 +10946,45 @@ cc_prebuilt_library_shared {
                 "libextensionlayer",
                 "libhwconfigurationutil",
                 "libz",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "com.oplus.node.previewdefognode",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/com.oplus.node.previewdefognode.so",
+            ],
+            shared_libs: [
+                "camera.oemlayer.uilayer",
+                "libui",
+                "libcamera_metadata",
+                "libcutils",
+                "liblog",
+                "libhwconfigurationutil",
+                "libutils",
+                "libhardware",
+                "libbinder",
+                "libbinder_ndk",
+                "liboutils",
+                "libocompression",
+                "libOpenCL",
+                "libVideoDehaze",
+                "camera.oemlayer.logger",
                 "libc++",
                 "libc",
                 "libm",
@@ -13370,7 +11176,6 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libselinux",
                 "libexif-jpeg-aps",
-                "libextendfile",
                 "libalog",
                 "libc++",
                 "libc",
@@ -13965,6 +11770,34 @@ cc_prebuilt_library_shared {
                 "libm",
                 "libdl",
                 "libc",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libMetaSDK",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libMetaSDK.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libcutils",
+                "libutils",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
             ],
         },
     },
@@ -14761,6 +12594,60 @@ cc_prebuilt_library_shared {
                 "libc",
                 "libm",
                 "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libVideoDehaze",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libVideoDehaze.so",
+            ],
+            shared_libs: [
+                "libtrace",
+                "liblog",
+                "libGLESv3",
+                "libEGL",
+                "libdl",
+                "libc",
+                "libm",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libVideoFaceLUT",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libVideoFaceLUT.so",
+            ],
+            shared_libs: [
+                "libtrace",
+                "liblog",
+                "libGLESv3",
+                "libEGL",
+                "libdl",
+                "libc",
+                "libm",
             ],
         },
     },
@@ -16697,6 +14584,40 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
+    name: "libocam_hmbird",
+    owner: "oneplus",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/odm/lib64/libocam_hmbird.so",
+            ],
+            shared_libs: [
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libcamera_metadata",
+                "libhardware",
+                "libbinder_ndk",
+                "liboplus-uah-client",
+                "libosensenativeproxy_client",
+                "libhwconfigurationutil",
+                "libjsoncpp",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    device_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libocce3a",
     owner: "oneplus",
     strip: {
@@ -17042,15 +14963,15 @@ cc_prebuilt_library_shared {
                 "proprietary/odm/lib64/libqsee_keybox_ca.so",
             ],
             shared_libs: [
-                "liblog",
-                "libcutils",
-                "libcrypto",
                 "libkeymasterprovision",
-                "libqmi_cci",
-                "libqmiservices",
                 "libkeymasterutils",
                 "libkeymasterdeviceutils",
                 "libqtikeymaster4",
+                "liblog",
+                "libcutils",
+                "libcrypto",
+                "libqmi_cci",
+                "libqmiservices",
                 "libhardware",
                 "libbase",
                 "libc++",
@@ -17779,6 +15700,7 @@ cc_prebuilt_library_shared {
                 "vendor.oplus.hardware.sendextcamcmd-V2-ndk",
                 "liboutils",
                 "libocompression",
+                "libocam_hmbird",
                 "libhcsfwk",
                 "libhcsutils",
                 "libc++",
@@ -18078,6 +16000,7 @@ cc_prebuilt_binary {
                 "android.frameworks.stats-V1-ndk",
                 "libbinder_ndk",
                 "libutils",
+                "libcutils",
                 "libcamera_metadata",
                 "libhardware",
                 "liblog",
@@ -18109,12 +16032,8 @@ cc_prebuilt_binary {
             ],
             shared_libs: [
                 "libesesbprovision",
-                "libkeymasterprovision",
                 "libqmi_cci",
                 "libqmiservices",
-                "libkeymasterutils",
-                "libkeymasterdeviceutils",
-                "libqtikeymaster4",
                 "libQSEEComAPI",
                 "libqsee_keybox_ca",
                 "vendor.qti.hardware.soter-V1-ndk",

@@ -140,13 +140,16 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Detect_BodyHead_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Detect_BodyHead_Gray.model \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Detect_CommonFace_BGR.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Detect_CommonFace_BGR.model \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Detect_CommonFace_BGR_PZ.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Detect_CommonFace_BGR_PZ.model \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Detect_Head_BGR.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Detect_Head_BGR.model \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Front_Align_occlusion.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Front_Align_occlusion.model \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Refine_Head.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Refine_Head.model \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Refine_RectQuality_AnimalBodyFaceEye.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Refine_RectQuality_AnimalBodyFaceEye.model \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Refine_RectQuality_AnimalBodyFaceEye_BGR.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Refine_RectQuality_AnimalBodyFaceEye_BGR.model \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Refine_RectQuality_HumanBodyFaceEye_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Refine_RectQuality_HumanBodyFaceEye_Gray.model \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Track_AnimalsBodyFaceEye_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Track_AnimalsBodyFaceEye_Gray.model \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Track_FaceRect20cls.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Track_FaceRect20cls.model \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Track_FaceRect20cls_snap.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Track_FaceRect20cls_snap.model \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Track_Head_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Track_Head_Gray.model \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/Vega_Track_HumanBody_Gray.model:$(TARGET_COPY_OUT_ODM)/etc/camera/Vega_Track_HumanBody_Gray.model \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/aiboost_qnn_htp2.7.2_16382673562495086299.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/aiboost_qnn_htp2.7.2_16382673562495086299.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/aiboost_qnn_htp2.7.2_828413902960689361.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/aiboost_qnn_htp2.7.2_828413902960689361.bin \
@@ -270,7 +273,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/capture_bokeh_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_bokeh_params.json \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/capture_lutportrait_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_lutportrait_params.json \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/capture_neonportrait_params.json:$(TARGET_COPY_OUT_ODM)/etc/camera/capture_neonportrait_params.json \
-    vendor/oneplus/macanc/proprietary/odm/etc/camera/cfr_bin/CFR_OPlus_EF017_UW_snapshot.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_OPlus_EF017_UW_snapshot.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/cfr_bin/CFR_macanExMain.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_macanExMain.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/cfr_bin/CFR_macanExWide.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_macanExWide.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/cfr_bin/CFR_macanMain.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/cfr_bin/CFR_macanMain.bin \
@@ -858,6 +860,14 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/video_MLFT_Post_Tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_MLFT_Post_Tele.json \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/video_MLFT_Post_Ultra_Tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_MLFT_Post_Ultra_Tele.json \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/video_MLFT_Post_Wide.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_MLFT_Post_Wide.json \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/video_dehaze.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_dehaze.json \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/video_facelut_aiccm_main.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_aiccm_main.json \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/video_facelut_aiccm_tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_aiccm_tele.json \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/video_facelut_aiccm_wide.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_aiccm_wide.json \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/video_facelut_main.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_main.json \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/video_facelut_tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_tele.json \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/video_facelut_ultra_tele.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_ultra_tele.json \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/video_facelut_wide.json:$(TARGET_COPY_OUT_ODM)/etc/camera/video_facelut_wide.json \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/wide_inv_padding_mapxy_33x25.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/wide_inv_padding_mapxy_33x25.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/wide_padding_mapxy_33x25.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/wide_padding_mapxy_33x25.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/display/qdcm_calib_data_AA607_P_7_A0020_dsc_cmd_mode_panel.json:$(TARGET_COPY_OUT_ODM)/etc/display/qdcm_calib_data_AA607_P_7_A0020_dsc_cmd_mode_panel.json \
@@ -868,7 +878,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/etc/horae/horae_target.conf:$(TARGET_COPY_OUT_ODM)/etc/horae/horae_target.conf \
     vendor/oneplus/macanc/proprietary/odm/etc/init/dvs-aidl-service.rc:$(TARGET_COPY_OUT_ODM)/etc/init/dvs-aidl-service.rc \
     vendor/oneplus/macanc/proprietary/odm/etc/init/init.audio.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.audio.rc \
-    vendor/oneplus/macanc/proprietary/odm/etc/init/init.camera_debug_ui.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_debug_ui.rc \
     vendor/oneplus/macanc/proprietary/odm/etc/init/init.camera_process.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_process.rc \
     vendor/oneplus/macanc/proprietary/odm/etc/init/init.camera_upate.rc:$(TARGET_COPY_OUT_ODM)/etc/init/init.camera_upate.rc \
     vendor/oneplus/macanc/proprietary/odm/etc/init/occe_create.rc:$(TARGET_COPY_OUT_ODM)/etc/init/occe_create.rc \
@@ -920,6 +929,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl7.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl7.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl8.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl8.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/spatializer/SPK_MOVIE_lvl9.bin:$(TARGET_COPY_OUT_ODM)/etc/spatializer/SPK_MOVIE_lvl9.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/static_lut_bt2020_to_sRGB_mm.cube:$(TARGET_COPY_OUT_ODM)/etc/static_lut_bt2020_to_sRGB_mm.cube \
     vendor/oneplus/macanc/proprietary/odm/etc/usecaseKvManager.xml:$(TARGET_COPY_OUT_ODM)/etc/usecaseKvManager.xml \
     vendor/oneplus/macanc/proprietary/odm/etc/wifi/wcn7750/bdwlan.elf:$(TARGET_COPY_OUT_ODM)/etc/wifi/wcn7750/bdwlan.elf \
     vendor/oneplus/macanc/proprietary/odm/etc/wifi/wcn7750/regdb.bin:$(TARGET_COPY_OUT_ODM)/etc/wifi/wcn7750/regdb.bin \
@@ -940,16 +950,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/alipay.b07:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/alipay.b07 \
     vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/alipay.b08:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/alipay.b08 \
     vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/alipay.mdt:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/alipay.mdt \
-    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/antdtx.b00:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b00 \
-    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/antdtx.b01:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b01 \
-    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/antdtx.b02:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b02 \
-    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/antdtx.b03:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b03 \
-    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/antdtx.b04:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b04 \
-    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/antdtx.b05:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b05 \
-    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/antdtx.b06:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b06 \
-    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/antdtx.b07:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b07 \
-    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/antdtx.b08:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.b08 \
-    vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/antdtx.mdt:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/antdtx.mdt \
     vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/cryptoeng.b00:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/cryptoeng.b00 \
     vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/cryptoeng.b01:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/cryptoeng.b01 \
     vendor/oneplus/macanc/proprietary/odm/firmware/secure_ta/cryptoeng.b02:$(TARGET_COPY_OUT_ODM)/firmware/secure_ta/cryptoeng.b02 \
@@ -1007,14 +1007,6 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/firmware/uff_spi.b07:$(TARGET_COPY_OUT_ODM)/firmware/uff_spi.b07 \
     vendor/oneplus/macanc/proprietary/odm/firmware/uff_spi.b08:$(TARGET_COPY_OUT_ODM)/firmware/uff_spi.b08 \
     vendor/oneplus/macanc/proprietary/odm/firmware/uff_spi.mdt:$(TARGET_COPY_OUT_ODM)/firmware/uff_spi.mdt \
-    vendor/oneplus/macanc/proprietary/odm/firmware/ufs/SAMSUNG-KLUEG4RHHF-F0G1.bin:$(TARGET_COPY_OUT_ODM)/firmware/ufs/SAMSUNG-KLUEG4RHHF-F0G1.bin \
-    vendor/oneplus/macanc/proprietary/odm/firmware/ufs/SAMSUNG-KLUFG4NHHB-F0G1.bin:$(TARGET_COPY_OUT_ODM)/firmware/ufs/SAMSUNG-KLUFG4NHHB-F0G1.bin \
-    vendor/oneplus/macanc/proprietary/odm/firmware/ufs/SAMSUNG-KLUGG8NHKB-F0H1.bin:$(TARGET_COPY_OUT_ODM)/firmware/ufs/SAMSUNG-KLUGG8NHKB-F0H1.bin \
-    vendor/oneplus/macanc/proprietary/odm/firmware/ufs/SKhynix-HN8T171EJKX151.bin:$(TARGET_COPY_OUT_ODM)/firmware/ufs/SKhynix-HN8T171EJKX151.bin \
-    vendor/oneplus/macanc/proprietary/odm/firmware/ufs/SKhynix-HN8T271EJKX152.bin:$(TARGET_COPY_OUT_ODM)/firmware/ufs/SKhynix-HN8T271EJKX152.bin \
-    vendor/oneplus/macanc/proprietary/odm/firmware/ufs/XBSTOR-XBUSC1B2AA9TF3.bin:$(TARGET_COPY_OUT_ODM)/firmware/ufs/XBSTOR-XBUSC1B2AA9TF3.bin \
-    vendor/oneplus/macanc/proprietary/odm/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh:$(TARGET_COPY_OUT_ODM)/firmware/ufs/move_target_ufs_fw_to_oplusreserve1.sh \
-    vendor/oneplus/macanc/proprietary/odm/firmware/ufs/ufs_version_config.xml:$(TARGET_COPY_OUT_ODM)/firmware/ufs/ufs_version_config.xml \
     vendor/oneplus/macanc/proprietary/odm/lib64/bm6a81v04s14n00.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n00.sm8845.bin \
     vendor/oneplus/macanc/proprietary/odm/lib64/bm6a81v04s14n01.sm8845.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n01.sm8845.bin \
     vendor/oneplus/macanc/proprietary/odm/lib64/bm6a81v04s14n02.bin:$(TARGET_COPY_OUT_ODM)/lib64/bm6a81v04s14n02.bin \
@@ -1219,102 +1211,21 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/camxfl300v2indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxfl300v2indices.bin \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/camxflcustom300indices.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/camxflcustom300indices.bin \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/chifdnodeconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/chifdnodeconfig.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.netrani.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.netrani.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.skyros.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.skyros.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm7750.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm7750.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8750.bin \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8850.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.chi.featurecompatibilityspecification.sm8850.bin \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.ofe.profiledb.default.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.ofe.profiledb.default.bin \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.ofe.profiledb.sm8850.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.ofe.profiledb.sm8850.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_imx766_lpai_ois.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_imx766_lpai_ois.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_imx766_ois.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_imx766_ois.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_imx858.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_imx858.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_s5kjn5.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_s5kjn5.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_sm8845.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qtech_s5kjn5_sm8845.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.sensormodule.qti_tpg0.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qti_tpg0.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.sensormodule.qti_tpg1.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qti_tpg1.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.sensormodule.qti_tpg2.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.qti_tpg2.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.sensormodule.shinetech_ov32c4c.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.shinetech_ov32c4c.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.sensormodule.sony_imx888.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensormodule.sony_imx888.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.sensorsocmap.socid_map.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.sensorsocmap.socid_map.bin \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.default.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.default.canoe.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_default.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_default.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_qtech_imx766.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_qtech_imx766.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_qtech_imx858.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_qtech_imx858.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_qtech_s5kjn5.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_qtech_s5kjn5.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_shinetech_ov32c.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_shinetech_ov32c.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_sony_imx888.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_sony_imx888.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_tpg.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_tpg.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.molokai_tpg2.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.molokai_tpg2.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.qtech_imx766.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.qtech_imx766.canoe.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.qtech_imx858.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.qtech_imx858.canoe.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.qtech_s5kjn5.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.qtech_s5kjn5.canoe.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.shinetech_ov32c.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.shinetech_ov32c.canoe.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.sony_imx888.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.sony_imx888.canoe.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.tpg.art.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.tpg.art.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.tpg.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.tpg.canoe.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/com.qti.tuned.tpg2.canoe.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/com.qti.tuned.tpg2.canoe.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/fairladyExfront_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fairladyExfront_3.pb \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/fairladyfront_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fairladyfront_3.pb \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/fdconfigoffline.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigoffline.bin \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/fdconfigpreview.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreview.bin \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/fdconfigpreviewlite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigpreviewlite.bin \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/fdconfigsecure.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigsecure.bin \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/fdconfigvideo.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideo.bin \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/fdconfigvideolite.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/fdconfigvideolite.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/infinitifront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/infinitifront_4.pb \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/lafafront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/lafafront_4.pb \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/lighthousefront_1.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/lighthousefront_1.pb \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/macanExFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/macanExFront_4.pb \
     vendor/oneplus/macanc/proprietary/vendor/lib64/camera/macanFront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/macanFront_4.pb \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/qfdserviceconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/qfdserviceconfig.bin \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/swangoosefrontmain_3.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/swangoosefrontmain_3.pb \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/swangoosefrontsub_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/swangoosefrontsub_4.pb \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/u9bfront_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/u9bfront_4.pb \
-    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/u9front_4.pb:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/u9front_4.pb
+    vendor/oneplus/macanc/proprietary/vendor/lib64/camera/qfdserviceconfig.bin:$(TARGET_COPY_OUT_VENDOR)/lib64/camera/qfdserviceconfig.bin
 
 PRODUCT_PACKAGES += \
-    com.qti.eeprom.gt24p128c2csli_imx766 \
-    com.qti.eeprom.irs2381c_polar \
-    com.qti.eeprom.p24c256c_imx766 \
-    com.qti.eeprom.truly_cmb433 \
-    com.qti.ois.bu63169gwz \
-    com.qti.ois.dw9784 \
-    com.qti.sensor.imx362 \
-    com.qti.sensor.imx363 \
-    com.qti.sensor.imx376 \
-    com.qti.sensor.imx386 \
-    com.qti.sensor.imx476 \
-    com.qti.sensor.imx481 \
-    com.qti.sensor.imx519 \
-    com.qti.sensor.imx563 \
-    com.qti.sensor.imx576 \
-    com.qti.sensor.imx586 \
-    com.qti.sensor.imx588 \
-    com.qti.sensor.imx686 \
-    com.qti.sensor.imx688 \
-    com.qti.sensor.imx766 \
-    com.qti.sensor.imx858 \
-    com.qti.sensor.imx888 \
-    com.qti.sensor.max7366_6dof \
-    com.qti.sensor.max7366_eyetrack \
-    com.qti.sensor.max7366_ov6211 \
-    com.qti.sensor.max7366_ov9282 \
-    com.qti.sensor.ov13855 \
-    com.qti.sensor.ov32c4c \
-    com.qti.sensor.ov64b40 \
-    com.qti.sensor.ov7251 \
-    com.qti.sensor.s5k2l7 \
-    com.qti.sensor.s5k2x5sp \
-    com.qti.sensor.s5k33dxx \
-    com.qti.sensor.s5k3m5 \
-    com.qti.sensor.s5k3p9 \
-    com.qti.sensor.s5k4h7 \
-    com.qti.sensor.s5k5e9yu05 \
-    com.qti.sensor.s5k5e9yx04 \
-    com.qti.sensor.s5khp1s \
-    com.qti.sensor.s5kjd1sp \
-    com.qti.sensor.s5kjn5 \
     com.qti.eisv2 \
     com.qti.eisv3 \
     com.qti.hvx.addconstant \
@@ -1499,7 +1410,6 @@ PRODUCT_PACKAGES += \
     libcamxofeswl \
     libcamxqsatalgo \
     libcamxsettingsmanager \
-    libcamxsocketclientutil \
     libcamxsocketserverutil \
     libcamxswispiqmodule \
     libcamxswlipedriver \
@@ -1514,7 +1424,7 @@ PRODUCT_PACKAGES += \
     libcolor-default \
     libcom.qti.chinodeutils \
     libdepthcomputation \
-    libeepromcutter \
+    libdscaalgo \
     libhcsutils_vendor \
     libhdr10plus \
     libhdr_stub \
@@ -1567,39 +1477,12 @@ PRODUCT_PACKAGES += \
     libui-stock \
     libutils-stock \
     libvideoml \
-    libDLDPP_skel \
-    libHexlpQnnHtp \
-    libHexlpQnnSystem \
-    libVppFrcQnnHtp \
-    libapn_dsp_skel \
-    libbitml_nsp_81na_skel \
-    libbitml_nsp_skel \
-    libdspCV_skel \
-    libfastcvadsp \
-    libfastcvdsp_skel \
-    libhdr_skel \
-    libmobilenet_dsp_frc \
-    libmobilenet_dsp_frc_networks \
-    libnsp_ipc_cdsp_skel \
-    libnspextensioncopyprovider \
-    libnspextensionfrcprovider \
-    libnspextensiongenericqnnprovider \
-    libnspextensionsuperresolutionprovider \
-    libqsegnetengine_dsp_skel \
-    libscveT2T_skel \
-    libsvDescMatchImpl_dsp_skel \
-    libsvDescMatch_dsp \
-    libsvdsp \
-    libsvswdsp \
-    libsvswdsp_skel \
-    libvpp_frc \
-    libvpp_gfrc_networks \
-    libvpp_svc_skel \
     vendor.qti.hardware.camera.aon-service-impl \
     vendor.qti.hardware.camera.offlinecamera-service-impl \
     vendor.qti.hardware.soter-V1-ndk \
-    libdolbyeffect_4.1 \
-    liboplusdolbyeffect_4.1 \
+    libdolbyeffect_5.0 \
+    libdolbyui \
+    liboplusdolbyeffect_5.0 \
     libQnnHtpV81Skel.signed.aiframe \
     libwechatsrubwc_skel \
     libQnnHtpV81Skel.unsigned.aiframe \
@@ -1607,6 +1490,7 @@ PRODUCT_PACKAGES += \
     libQnnHtpPrepare.aiframe \
     libQnnHtpV81Stub.aiframe \
     libQnnSystem.aiframe \
+    libaiboost_litert \
     libaiboost_qnn_external_delegate.aiframe \
     libqcom_llm \
     libtransformer_lite \
@@ -1624,6 +1508,7 @@ PRODUCT_PACKAGES += \
     com.oplus.node.sstabphoto \
     com.oplus.node.sstabrealt \
     com.oplus.node.videoainr \
+    com.oplus.node.videodehaze \
     com.oplus.node.videomlft \
     com.oplus.stats.aec \
     com.oplus.stats.af \
@@ -1632,6 +1517,7 @@ PRODUCT_PACKAGES += \
     libcamxoemsatsoftwarefusionwrapper \
     libcamxoemsatwrapper \
     com.oplus.mcx.linearmapper \
+    com.oplus.node.previewdefognode \
     lib2DSlender \
     libAECParamParser \
     libAF \
@@ -1660,6 +1546,7 @@ PRODUCT_PACKAGES += \
     libImageWarpMask \
     libImplicitWatermark \
     libMNN \
+    libMetaSDK \
     libNamaWrapper \
     libODNN \
     libOPAlgoCamAIBeautyBodyDetection \
@@ -1691,6 +1578,8 @@ PRODUCT_PACKAGES += \
     libSuperRaw \
     libUpScale \
     libVideoAIProc \
+    libVideoDehaze \
+    libVideoFaceLUT \
     libVideoMLFT \
     libWaterMark \
     lib_cryptoeng_api \
@@ -1764,6 +1653,7 @@ PRODUCT_PACKAGES += \
     libmvgcommon \
     libmvgfusion \
     libocai_to_oprec_wrapper \
+    libocam_hmbird \
     libocce3a \
     libocompression \
     libomp \
