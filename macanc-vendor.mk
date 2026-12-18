@@ -249,13 +249,35 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/odt/ODT_Photo:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/odt/ODT_Photo \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/odt/ODT_Pre:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/odt/ODT_Pre \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/odt/ODT_Video:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/odt/ODT_Video \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/HDR/SC16Lut0:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/HDR/SC16Lut0 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/HDR/SC16Lut1:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/HDR/SC16Lut1 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/HDR/SC16Lut2:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/HDR/SC16Lut2 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/HDR/SC16Lut3:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/HDR/SC16Lut3 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/HDR/SC16Lut4:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/HDR/SC16Lut4 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/HDR/SC16Lut5:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/HDR/SC16Lut5 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/HDR/SC16Lut6:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/HDR/SC16Lut6 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/HDR/SC16Lut7:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/HDR/SC16Lut7 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/HDR/SC16Lut8:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/HDR/SC16Lut8 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/SDR/SC16Lut0:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/SDR/SC16Lut0 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/SDR/SC16Lut1:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/SDR/SC16Lut1 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/SDR/SC16Lut2:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/SDR/SC16Lut2 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/SDR/SC16Lut3:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/SDR/SC16Lut3 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/SDR/SC16Lut4:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/SDR/SC16Lut4 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/SDR/SC16Lut5:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/SDR/SC16Lut5 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/SDR/SC16Lut6:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/SDR/SC16Lut6 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/SDR/SC16Lut7:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/SDR/SC16Lut7 \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/palette/SDR/SC16Lut8:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/palette/SDR/SC16Lut8 \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/Ditherout:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/Ditherout \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/FromXml:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/FromXml \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/SimTool.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/SimTool.ini \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/SimTool_Dolby.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/SimTool_Dolby.ini \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/SimTool_Master.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/SimTool_Master.ini \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/SimTool_Palette_Photo_Night.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/SimTool_Palette_Photo_Night.ini \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/SimTool_Palette_Photo_Normal.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/SimTool_Palette_Photo_Normal.ini \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/SimTool_Palette_Photo_Portrait.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/SimTool_Palette_Photo_Portrait.ini \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/SimTool_Photo_Master.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/SimTool_Photo_Master.ini \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/SimTool_Photo_Normal.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/SimTool_Photo_Normal.ini \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/SimTool_Preview_Palette_Normal.ini:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/SimTool_Preview_Palette_Normal.ini \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/TriggerBIN:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/TriggerBIN \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/TriggerBINPhoto_Sensor0:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/TriggerBINPhoto_Sensor0 \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/basictone/setting/TriggerBINPhoto_Sensor1:$(TARGET_COPY_OUT_ODM)/etc/camera/basictone/setting/TriggerBINPhoto_Sensor1 \
@@ -777,6 +799,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/gt-old-times.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/gt-old-times.cube.rgb.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/gt-quietly-ele.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/gt-quietly-ele.cube.rgb.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/gt-steaming.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/gt-steaming.cube.rgb.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/hu_po.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/hu_po.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/interstellar_space.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/interstellar_space.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/island.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/island.cube.rgb.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/jw_sun.CUBE.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/jw_sun.CUBE.rgb.bin \
@@ -797,6 +820,7 @@ PRODUCT_COPY_FILES += \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/oplus-yellow-blue.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/oplus-yellow-blue.cube.rgb.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/p4_1.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/p4_1.cube.rgb.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/p4_3.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/p4_3.cube.rgb.bin \
+    vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/qing_tou.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/qing_tou.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/rJ5g5vPWG:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/rJ5g5vPWG \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/red-red.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/red-red.cube.rgb.bin \
     vendor/oneplus/macanc/proprietary/odm/etc/camera/meishe_lut/sky-blue.cube.rgb.bin:$(TARGET_COPY_OUT_ODM)/etc/camera/meishe_lut/sky-blue.cube.rgb.bin \
